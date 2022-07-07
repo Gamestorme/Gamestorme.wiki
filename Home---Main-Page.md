@@ -22,8 +22,6 @@ The repository has two main branches:
 `develop`, the branch where the active development takes place; receives changes frequently
 
 Your work will be based off the `develop` branch.
-***
-
 
 To incorporate new commits from `develop` into your feature branch, use `git pull` or equivalent GUI action.  For more on `git`, make sure to go over [git's documentation](https://git-scm.com/doc). 
 
