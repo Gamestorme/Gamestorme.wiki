@@ -25,7 +25,7 @@ Your work will be based off the `develop` branch.
 ***
 
 
-To incorporate new commits from `develop` into your feature branch, use `git pull` or equivalent GUI action.
+To incorporate new commits from `develop` into your feature branch, use `git pull` or equivalent GUI action.  For more on `git`, make sure to go over [git's documentation](https://git-scm.com/doc). 
 
 Make sure to create a branch like this `feature/name-of-your-feature`, and push directly to the repo (`develop` branch).
 
