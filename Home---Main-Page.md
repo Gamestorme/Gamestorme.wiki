@@ -23,11 +23,11 @@ The repository has two main branches:
 
 Your work will be based off the `develop` branch.
 
+## Commit your changes
 To incorporate new commits from `develop` into your feature branch, use `git pull` or equivalent GUI action.  For more on `git`, make sure to go over [git's documentation](https://git-scm.com/doc). 
 
 Make sure to create a branch like this `feature/name-of-your-feature`, and push directly to the repo (`develop` branch).
 
-## Commit your changes
 After a portion of feature you are working on is done, it's time to commit your changes!  Make sure that your changes reflect the requirements from this wiki and from the ticket from the _Projects_ page.
 
 Each commit should be small, self-contained, and should solve only one problem at a time, unless instructed otherwise due to any broken issues, however, this is very unlikely.
