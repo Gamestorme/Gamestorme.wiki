@@ -12,7 +12,7 @@ _Remote Project_ = any project that is not the website, i.e. wallet, apps, web a
 
 `develop` - this branch is where you will create your feature branch in order to develop and create your code changes. Once you have this branch on your local This branch will be used to merge into main once code comply with code quality.
 
-# Create a fork
+## Create a fork
 First, fork the repository.
 
 The repository has two main branches:
