@@ -35,7 +35,7 @@ Each commit should be small, self-contained, and should solve only one problem a
 Each commit name and message should be clear, concise, and informative: Please consider checking these resources: [writing a commit message](https://chris.beams.io/posts/git-commit/) and [writing a good commit message](https://dev.to/chrissiemhrk/git-commit-message-5e21)
 
 ## Create a pull request
-When you are done, you will create a [pull request](https://github.com/gamestorme FIX) to request feedback from the rest of the community. At this point, your code will be automatically tested against our [code guidelines](https://github.com/gamestorme FIX)) (Spotless, SonarCloud, CodeQL, and more).
+When you are done, you will create a [pull request](https://github.com/Gamestorme/Gamestorme) to request feedback from the rest of the team. At this point, your code will be verified to ensure it meets the best quality practices.
 
 Each pull request should be clear, concise, and informative. Please consider checking these resources: [writing a great pull request](https://www.pullrequest.com/blog/writing-a-great-pull-request-description/) and [unwritten guide to pull requests](https://www.atlassian.com/blog/git/written-unwritten-guide-pull-requests).
 
